@@ -1,0 +1,65 @@
+import java.util.Scanner;
+
+public class SchoolPage {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("=================================");
+        System.out.println("       SCHOOL MANAGEMENT");
+        System.out.println("=================================");
+
+        System.out.print("Enter School Name: ");
+        String schoolName = sc.nextLine();
+
+        System.out.print("Enter Student Name: ");
+        String studentName = sc.nextLine();
+
+        System.out.print("Enter Roll Number: ");
+        int rollNo = sc.nextInt();
+
+        System.out.print("Enter Class: ");
+        int studentClass = sc.nextInt();
+
+        System.out.print("Enter Marks in English: ");
+        int english = sc.nextInt();
+
+        System.out.print("Enter Marks in Maths: ");
+        int maths = sc.nextInt();
+
+        System.out.print("Enter Marks in Science: ");
+        int science = sc.nextInt();
+
+        int total = english + maths + science;
+        double percentage = total / 3.0;
+
+        String grade;
+
+        if (percentage >= 90)
+            grade = "A+";
+        else if (percentage >= 80)
+            grade = "A";
+        else if (percentage >= 70)
+            grade = "B";
+        else if (percentage >= 60)
+            grade = "C";
+        else
+            grade = "Fail";
+
+        System.out.println("\n========== STUDENT REPORT ==========");
+        System.out.println("School Name : " + schoolName);
+        System.out.println("Student Name: " + studentName);
+        System.out.println("Roll Number : " + rollNo);
+        System.out.println("Class       : " + studentClass);
+        System.out.println("------------------------------------");
+        System.out.println("English     : " + english);
+        System.out.println("Maths       : " + maths);
+        System.out.println("Science     : " + science);
+        System.out.println("------------------------------------");
+        System.out.println("Total Marks : " + total);
+        System.out.println("Percentage  : " + percentage + "%");
+        System.out.println("Grade       : " + grade);
+        System.out.println("====================================");
+
+        sc.close();
+    }
+}
